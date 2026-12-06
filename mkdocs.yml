@@ -1,0 +1,8 @@
+site_name: "HVAC Repair Open Data Hub"
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Methodology: methodology.md
+  - Cities:
+      - "Oxnard, CA": cities/oxnard-ca-hvac-repair.md
